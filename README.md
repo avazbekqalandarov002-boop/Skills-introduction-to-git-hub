@@ -1,16 +1,1 @@
-# Introduction to GitHub
-
-<img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
-
-Hey avazbekqalandarov002-boop!
-
-Mona here. I'm done preparing your exercise. Hope you enjoy! 💚
-
-Remember, it's self-paced so feel free to take a break! ☕️
-
-[![](https://img.shields.io/badge/Go%20to%20Exercise-%E2%86%92-1f883d?style=for-the-badge&logo=github&labelColor=197935)](https://github.com/avazbekqalandarov002-boop/Skills-introduction-to-git-hub/issues/1)
-
----
-
-&copy; 2025 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
-
+Welcome to my profile! I am Avazbek , studying or working in data analysis and AI. I share my interesting projects, code, and analyses here. My core skills are Python, SQL, databases, and machine learning. Feel free to explore my projects and leave your feedback!
